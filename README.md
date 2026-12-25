@@ -195,7 +195,7 @@ MongoLeaderElector(
 
 ## Requirements
 
-- Python >= 3.10
+- Python >= 3.11
 - pymongo >= 4.13, < 5.0
 
 ## License
